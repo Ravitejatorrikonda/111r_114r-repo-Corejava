@@ -1,20 +1,20 @@
 package com.constructor.chainingg;
 
 class A {
-	String str1 = "this is parent class";
+	String str = "this is parent class";
 
 	public void getData() {
-		System.out.println(str1);
+		System.out.println(str);
 	}
 
 }
 
 class B extends A {
-	String str2 = "this is child class";
+	String str = "this is child class";
 
 	public void getData() {
 		
-		System.out.println(super.str1);
+		System.out.println(super.str);
 	}
 }
 
@@ -22,8 +22,8 @@ public class Example3 {
 
 	public static void main(String[] args) {
 
-		A a = new B();
-		a.getData();
+		B b = new B();
+		b.getData();
 
 	}
 
